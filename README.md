@@ -26,9 +26,6 @@
 <!-- ───────────────────────── ABOUT ME ───────────────────────── -->
 
 ## 🌸 &nbsp;About Me
-
-<img align="right" width="130" src="https://github.com/user-attachments/assets/80e0f907-b4f6-456a-a215-d9bdbc738b07"/>
-
 ```yaml
 name: Karla Estefany Hernández Pocasangre
 location: El Salvador 🇸🇻
@@ -65,9 +62,9 @@ open_to: "Remote frontend / full-stack roles & collaborations 🤝"
 
 | Project | About | Stack |
 |:--|:--|:--|
-| 🐠 **[Fisher Aquarium & Pet Shop](https://github.com/KarlaPocasangre/fisher-aquarium-case-study)** | E-commerce web + Android app for a real pet store · full-stack technical lead | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> |
-| 🏠 **[Aegis Home](https://github.com/KarlaPocasangre/aegis-home)** | AI app that finds fall hazards from one photo · Meta AI Hackathon 2026 · [live demo](https://aegishome.vercel.app) | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> |
-| 🐢 **[IncuBase](https://github.com/KarlaPocasangre/IncuBase)** | Sea turtle hatchery management system · technical lead | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> |
+| **[Fisher Aquarium & Pet Shop](https://github.com/KarlaPocasangre/fisher-aquarium-case-study)** | E-commerce web + Android app for a real pet store · full-stack technical lead | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/> |
+| **[Aegis Home](https://github.com/KarlaPocasangre/aegis-home)** | AI app that finds fall hazards from one photo · Meta AI Hackathon 2026 · [live demo](https://aegishome.vercel.app) | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> |
+| **[IncuBase](https://github.com/KarlaPocasangre/IncuBase)** | Sea turtle hatchery management system · technical lead | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> |
 
 <sub>👉 [See all repositories](https://github.com/KarlaPocasangre?tab=repositories)</sub>
 
