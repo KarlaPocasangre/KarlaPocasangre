@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/karlapocasangre/"><img src="https://img.shields.io/badge/LinkedIn-karlapocasangre-C44DFF?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:karlahernandezpocasangre@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-FF6B9D?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://drive.google.com/file/d/1qfkL7IaxUfuCKQCUbr5L1iqc6sjeIJza/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-View_CV-00B8D9?style=flat-square&logo=readdotcv&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open_to-Remote_work-FF9F43?style=flat-square"/>
+  <a href="https://karlapocasangre.dev/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-2ED573?style=flat-square&logo=googlechrome&logoColor=white"/></a>
 </p>
 
 </div>
